@@ -3,6 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START268D/problems/MARBLECOLL
-// Solved on: 2026-12-09T15:31:22.033Z
+// Solved on: 2026-12-09T15:33:46.432Z
 
 // source not captured automatically - open the solution page and copy it manually
