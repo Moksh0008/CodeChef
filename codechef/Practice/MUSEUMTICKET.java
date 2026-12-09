@@ -3,12 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START268D/problems/MUSEUMTICKET
-// Solved on: 2026-12-09T15:16:36.819Z
+// Solved on: 2026-12-09T15:17:53.855Z
 
-3
-3
-3 1 2
-4
-2 7 3 5
-5
-4 6 2 7 1
+// source not captured automatically - open the solution page and copy it manually
