@@ -3,17 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/FIVESETS
-// Solved on: 2026-12-16T15:37:56.729Z
+// Solved on: 2026-12-16T15:38:34.857Z
 
-import java.util.*;
-import java.lang.*;
-import java.io.*;
-
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		// your code goes here
-
-	}
-}
+// source not captured automatically - open the solution page and copy it manually
