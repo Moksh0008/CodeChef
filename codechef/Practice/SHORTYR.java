@@ -3,20 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START271D/problems/SHORTYR
-// Solved on: 2026-12-30T16:13:10.618Z
+// Solved on: 2026-12-30T16:15:33.819Z
 
-import java.util.*;
-import java.lang.*;
-import java.io.*;
-
-class Codechef
-{
-    public static void main (String[] args) throws java.lang.Exception
-    {
-        Scanner sc = new Scanner(System.in);
-
-        int Y = sc.nextInt();
-
-        System.out.println(Y % 100);
-    }
-}
+// source not captured automatically - open the solution page and copy it manually
